@@ -1,0 +1,30 @@
+[
+    {
+        "nama": "Tenda Dome",
+        "jenis": "Tenda",
+        "harga": 50000,
+        "stok": 10,
+        "detail": 4
+    },
+    {
+        "nama": "Tenda Family",
+        "jenis": "Tenda",
+        "harga": 85000,
+        "stok": 10,
+        "detail": 6
+    },
+    {
+        "nama": "Sleeping Bag Polar",
+        "jenis": "SleepingBag",
+        "harga": 20000,
+        "stok": 10,
+        "detail": "Polar"
+    },
+    {
+        "nama": "Alat Masak",
+        "jenis": "SleepingBag",
+        "harga": 50000,
+        "stok": 10,
+        "detail": "2"
+    }
+]

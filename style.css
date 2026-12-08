@@ -1,0 +1,367 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    color: #222;
+    margin: 0;
+}
+
+header {
+    background: #26382c;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+.akun {
+    margin-top: 15px;
+}
+
+.akun a {
+    background: white;
+    color: black;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 25px auto;
+}
+
+.daftar-alat {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.card, .form, .struk {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.card h3 {
+    color: #26382c;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background: #26382c;
+    color: white;
+    padding: 10px 15px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #405b47;
+}
+
+.hapus {
+    background: #a83232;
+}
+
+.hapus:hover {
+    background: #7d2222;
+}
+
+.pesan {
+    background: #e4f2e5;
+    padding: 12px;
+    margin: 15px 0;
+    border-radius: 5px;
+}
+
+.struk {
+    border: 2px dashed #26382c;
+}
+
+.login-box {
+    width: 90%;
+    max-width: 400px;
+    background: white;
+    margin: 80px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px #ccc;
+}
+
+.login-box h1 {
+    text-align: center;
+    color: #26382c;
+}
+
+.login-box p {
+    text-align: center;
+}
+
+.info {
+    font-size: 13px;
+    color: #666;
+    margin-top: 20px;
+}
+
+@media screen and (max-width: 600px) {
+    .container {
+        width: 95%;
+    }
+
+    header {
+        padding: 15px;
+    }
+}
+
+/* ===== TAMPILAN BARU CAMPING RENTAL ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+}
+
+/* HEADER */
+header {
+    background-color: #222;
+    color: white;
+    padding: 25px 30px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+}
+
+header p {
+    color: #ccc;
+    margin-top: 8px;
+}
+
+.akun {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.akun a {
+    color: white;
+    background-color: #555;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+.akun a:hover {
+    background-color: #777;
+}
+
+/* CONTAINER */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.container > h2 {
+    margin-bottom: 20px;
+}
+
+/* DAFTAR ALAT */
+.daftar-alat {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.card p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* FORM */
+.form {
+    background-color: white;
+    max-width: 500px;
+    margin: 25px auto;
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.form h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: white;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #555;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 11px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 6px;
+    background-color: #222;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #444;
+}
+
+/* FORM EDIT DI DALAM CARD */
+.card form {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+.card form h3 {
+    font-size: 16px;
+}
+
+.card form button {
+    margin-top: 12px;
+}
+
+/* BUTTON HAPUS */
+button.hapus {
+    background-color: #777;
+}
+
+button.hapus:hover {
+    background-color: #444;
+}
+
+/* PESAN */
+.pesan {
+    background-color: #eaeaea;
+    color: #222;
+    padding: 12px;
+    margin: 20px auto;
+    max-width: 500px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+/* STRUK */
+.struk {
+    background-color: white;
+    max-width: 500px;
+    margin: 25px auto;
+    padding: 25px;
+    border: 1px dashed #555;
+    border-radius: 8px;
+}
+
+.struk h2 {
+    text-align: center;
+    border-bottom: 1px dashed #999;
+    padding-bottom: 15px;
+}
+
+.struk p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.struk h3 {
+    border-top: 1px dashed #999;
+    padding-top: 15px;
+    text-align: right;
+}
+
+/* TAMPILAN HP */
+@media (max-width: 600px) {
+    header {
+        padding: 20px 15px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .daftar-alat {
+        grid-template-columns: 1fr;
+    }
+
+    .form,
+    .struk {
+        padding: 18px;
+    }
+}
